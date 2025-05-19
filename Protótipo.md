@@ -34,4 +34,4 @@ O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens
 > Site: https://www.pathe.com/en/ <br>
 > Redes Sociais (Instagram): https://www.instagram.com/pathefilms/?locale=pt_BR&hl=el
 
-## Widgets
+## 1.3 Widgets
