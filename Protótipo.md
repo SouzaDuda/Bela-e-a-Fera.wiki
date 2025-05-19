@@ -15,8 +15,23 @@
 ![Dados](https://github.com/SouzaDuda/Bela-e-a-Fera/blob/main/IMG/Dados.png)
 ![Elenco](https://github.com/SouzaDuda/Bela-e-a-Fera/blob/main/IMG/Elenco.png)
 
-## Descrição detalhada da aplicação
+## 1.2 Descrição detalhada da aplicação
 
+O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens com efeito carrossel, e também o usuário clicar para visualizar mais imagens na sequência, além de duas seções/caixas de textos clicáveis (Informações e Links) que abriram mais opções de itens clicáveis para mais informações. Como também uma barra de pesquisa, que permite o usuário clicar e inserir o texto que deseja, além de um ícone ao fim da barra indicando a tela inicial (Home) que ao clicar retorna para o início. <br>
+<br>
+**Na seção informações** ela contém links de formas separadas da informação em um todo, sendo cada um deles apresentando o dado junto com datas, textos e imagens (não clicáveis).
 
+**Na seção links** é possível ver os links dos trailer (Original em Francês e Legendado em PT-BR), e a seção de redes sociais e site da empresa principal (_Pathé_).<br>
+<br>
+**Links** <br>
+<br>
+⭢ **Trailer** <br>
+> Oficial: https://www.youtube.com/watch?v=837XlTf8b6g <br>
+> Legendado: https://www.youtube.com/watch?v=ALDomgsU64U
+<br>
+
+⭢ **Site e Redes Sociais** <br>
+> Site: https://www.pathe.com/en/ <br>
+> Redes Sociais (Instagram): https://www.instagram.com/pathefilms/?locale=pt_BR&hl=el
 
 ## Widgets
