@@ -17,7 +17,7 @@
 
 ## 1.2 Descrição detalhada da aplicação
 
-O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens com efeito carrossel, e também o usuário clicar para visualizar mais imagens na sequência, além de duas seções/caixas de textos clicáveis (Informações e Links) que abriram mais opções de itens clicáveis para mais informações. Como também uma barra de pesquisa, que permite o usuário clicar e inserir o texto que deseja, além de um ícone ao fim da barra indicando a tela inicial (Home) que ao clicar retorna para o início. <br>
+O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens com efeito carrossel, e também o usuário clicar para visualizar mais imagens na sequência, além de duas seções/caixas de textos clicáveis (Informações e Links) que abriram mais opções de itens clicáveis para mais informações. Como também uma barra de pesquisa, que permite o usuário clicar e inserir o texto que deseja, além de um ícone (um botão) ao fim da barra indicando a tela inicial (Home) que ao clicar retorna para o início. <br>
 <br>
 **Na seção informações** ela contém links de formas separadas da informação em um todo, sendo cada um deles apresentando o dado junto com datas, textos e imagens (não clicáveis).
 
