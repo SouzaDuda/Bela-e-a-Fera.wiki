@@ -44,7 +44,7 @@ O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens
 |TextField| Permite com que o usuário insira um texto (campo da barra de pesquisa) com o teclado que o programador desejar.| Todas|
 |AppBar| Basicamente é uma barra de menu que contém vários elementos como ícones e texto| Todas|
 |ListTile| É um bloco de lista, podendo ser composta de ícones e textos| PagInicial e PagInicialClick|
-|Image|xxxxxxxxx| PagInicial e PagInicialClick|
-|Icon|xxxxxxxxx| PagInicial e PagInicialClick|
-|ExpansionPanel|xxxxxxxxx| xxxxxxxxxxxxxxx|
-|Image|xxxxxxxxx| xxxxxxxxxxxxx|
+|Image|Um widget que mostra uma imagem, sendo suportado vários formatos de imagens.| PagInicial e PagInicialClick|
+|Icon|Um ícone gráfico desenhado em um "glifo" (glifos são símbolos gráficos que representam uma palavra, ideia ou conceito) | Todas|
+|ExpansionPanel|Um painel de expansão clicável, possuindo um cabeçalho (título) e corpo (conteúdo), podendo ser exapandido ou recolhido. Sendo o conteúdo só visível quando expandido. | PagInicial e PagInicialClick|
+|TextButton|É um botão de texto do Material Design, ele se baseia na posição de outros elementos e não possui bordas| PagInicialClick|
