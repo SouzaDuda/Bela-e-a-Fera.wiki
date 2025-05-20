@@ -15,6 +15,8 @@
 ![Dados](https://github.com/SouzaDuda/Bela-e-a-Fera/blob/main/IMG/Dados.png)
 ![Elenco](https://github.com/SouzaDuda/Bela-e-a-Fera/blob/main/IMG/Elenco.png)
 
+> Caso as imagens não carreguem, segue o link: https://github.com/SouzaDuda/Bela-e-a-Fera/tree/main/IMG
+<br>
 ## 1.2 Descrição detalhada da aplicação
 
 O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens com efeito carrossel, e também o usuário clicar para visualizar mais imagens na sequência, além de duas seções/caixas de textos clicáveis (Informações e Links) que abriram mais opções de itens clicáveis para mais informações. Como também uma barra de pesquisa, que permite o usuário clicar e inserir o texto que deseja, além de um ícone (um botão) ao fim da barra indicando a tela inicial (Home) que ao clicar retorna para o início. <br>
