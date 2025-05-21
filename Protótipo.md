@@ -102,3 +102,31 @@ Parâmetros principais:
 * elevation: sombra abaixo da AppBar
 * bottom: um widget extra abaixo da barra (como abas).
 * centerTitle: centraliza o título (em iOS, é padrão).
+
+**Icon** <br>
+Exibe um ícone simples. <br>
+Parâmetros principais:
+* icon: o ícone a ser mostrado (como Icons.home).
+* size: tamanho do ícone.
+* color: cor do ícone.
+* semanticLabel: descrição para leitores de tela.
+* textDirection: direção do texto, se afeta o layout do ícone.
+
+**ExpansionPanel** <br>
+Painel expansível que mostra/oculta conteúdo. <br>
+Parâmetros principais:
+
+* headerBuilder: função que constrói o cabeçalho do painel.
+* body: conteúdo exibido quando expandido.
+* isExpanded: define se o painel está expandido.
+* canTapOnHeader: se o cabeçalho responde ao toque para expandir/recolher.
+
+**TextButton** <br>
+Um botão de texto simples, sem elevação. <br>
+Parâmetros principais:
+
+* onPressed: função chamada ao pressionar o botão.
+* child: geralmente um texto (ou outro widget).
+* style: estilo visual do botão (cor, forma, padding).
+* autofocus: se recebe foco automaticamente.
+* focusNode: controle do foco.
