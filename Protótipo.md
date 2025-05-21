@@ -47,3 +47,58 @@ O aplicativo **Rosales** possui uma tela inicial contendo uma galeria de imagens
 |Icon|Um ícone gráfico desenhado em um "glifo" (glifos são símbolos gráficos que representam uma palavra, ideia ou conceito). Será utilizado no AppBar mais especificamente dentro da barra de pesquisa para redicerionamento. | Todas|
 |ExpansionPanel|Um painel de expansão clicável, possuindo um cabeçalho (título) e corpo (conteúdo), podendo ser exapandido ou recolhido. Sendo o conteúdo só visível quando expandido. Será utilizada quando o usuário clicar em alguma das seções e aparecer mais "seções" com mais informações (Botões/TextButtons).  | PagInicial e PagInicialClick|
 |TextButton|É um botão de texto do Material Design, ele se baseia na posição de outros elementos e não possui bordas. Será utilizado em cada uma das sub seções da seção principal, pois não conterá bordas somente o texto.| PagInicialClick|
+
+## 1.4 Parâmetros dos Widgets
+
+**IconButton** <br>
+Um botão que exibe apenas um ícone. <br> 
+Parâmetros principais:
+* icon: o ícone que será exibido (obrigatório). <br>
+* onPressed: função chamada quando o botão é pressionado. <br>
+* iconSize: tamanho do ícone. <br>
+* color: cor do ícone. <br>
+* padding: espaço ao redor do ícone.<br>
+* alignment: alinhamento dentro do botão.<br>
+* tooltip: texto de dica exibido ao segurar o botão (útil em desktop/web).<br>
+
+**Scaffold**<br>
+É a estrutura base para a interface de uma tela. <br>
+Parâmetros principais:
+* appBar: barra superior da tela.
+* body: conteúdo principal da tela.
+* floatingActionButton: botão flutuante (como o de "+").
+* floatingActionButtonLocation: posição do botão flutuante.
+* drawer: menu lateral à esquerda.
+* endDrawer: menu lateral à direita.
+* bottomNavigationBar: barra de navegação inferior.
+* bottomSheet: widget fixo na parte de baixo da tela.
+* backgroundColor: cor de fundo da tela.
+* resizeToAvoidBottomInset: se o layout deve ajustar ao abrir o teclado.
+
+**TextField** <br>
+Campo para entrada de texto pelo usuário. <br>
+Parâmetros principais:
+
+* controller: controla o texto digitado.
+* focusNode: gerencia o foco do campo.
+* decoration: aparência visual (rótulo, bordas, ícones).
+* keyboardType: tipo de teclado (texto, número, email, etc.).
+* textInputAction: ação do botão do teclado (como “done”, “next”).
+* obscureText: oculta o texto (usado para senhas).
+* autofocus: abre o teclado automaticamente ao entrar na tela.
+* maxLines: número máximo de linhas.
+* maxLength: número máximo de caracteres.
+* onChanged: chamado sempre que o texto muda.
+* onSubmitted: chamado ao pressionar "Enter" no teclado.
+
+**AppBar**<br>
+A barra no topo da tela, geralmente com título e ações. <br>
+Parâmetros principais:
+* title: título da barra (geralmente um texto).
+* actions: lista de ícones/botões à direita.
+* leading: widget do lado esquerdo (como botão de voltar).
+* automaticallyImplyLeading: define se mostra automaticamente o botão de voltar.
+* backgroundColor: cor da barra.
+* elevation: sombra abaixo da AppBar
+* bottom: um widget extra abaixo da barra (como abas).
+* centerTitle: centraliza o título (em iOS, é padrão).
