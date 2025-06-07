@@ -1,0 +1,13 @@
+## Semana 1 - 03/06/2025 a 08/06/2025
+
+**Dias 03/06 a 05/06** <br>
+<br>
+Foi iniciado o projeto, se acostumando com a criação de projetos e como o _Flutter_ funciona. <br>
+O primeiro item a ser construído foi a barra de pesquisa com TextField, um ícone e dois IconsButton (ícones que podem ser clicáveis) além da parte de design para ser minimamente organizado e intuitivo.
+<br>
+<br>
+**Dias 07/06 a 08/06** <br>
+<br>
+Retomando o projeto, foi iniciado a construção da galeria de imagens com mudança de imagens automaticamente. <br>
+**Opção nº1:** Um botão ao ser clicado abrirá a galeria
+**Opção nº2:** Em fase de testes, a própria galeria ficar na tela principal.
