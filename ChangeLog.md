@@ -9,5 +9,5 @@ O primeiro item a ser construído foi a barra de pesquisa com TextField, um íco
 **Dias 07/06 a 08/06** <br>
 <br>
 Retomando o projeto, foi iniciado a construção da galeria de imagens com mudança de imagens automaticamente. <br>
-**Opção nº1:** Um botão ao ser clicado abrirá a galeria <br>
+**Opção nº1:** Um botão ao ser clicado abrirá a galeria. <br>
 **Opção nº2:** Em fase de testes, a própria galeria ficar na tela principal.
