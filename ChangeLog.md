@@ -16,11 +16,7 @@ Retomando o projeto, foi iniciado a construção da galeria de imagens com mudan
 <br>
 Após testes a opção nº2 foi um sucesso, porém com mudanças do que era o planejado, a barra de pesquisa terá que ficar abaixo da galeria de fotos pois estava dando vários problemas (como a tela ficando vazia, sem exibir nem a barra nem as fotos). <br>
 <br>
-**Opção nº1, Código** <br>
 
-> **main.dart:** <br>
-> **auto_image_slider:** <br>
-
-**Opção nº2, Código** <br>
-> **main.dart:** <br>
-> **auto_image_slider:** <br>
+**Dias 08/06 a 17/06** <br>
+<br>
+Continuando o projeto, foi criado uma lista expansível onde contém vários TextButton, além da programação da barra de pesquisa para que aparecesse as opções. Porém a barra de pesquisa foi descartada, pois não havia muito motivo para ela existir então por mudança de última hora ela foi removida, mas além disso foram criadas também as páginas com os dados solicitados. Além de linkar os botões aos seus respectivos links de redes sociais e youtube.
