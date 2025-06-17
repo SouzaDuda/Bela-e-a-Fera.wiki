@@ -19,4 +19,7 @@ O protótipo tem que conter dados reais e mapa de navegação, além de uma expl
 
 ## Links para as páginas
 * [1. Protótipo](https://github.com/SouzaDuda/Bela-e-a-Fera/wiki/1.-Prot%C3%B3tipo)</br>
-  * [1. Informações Gerais](https://github.com/SouzaDuda/MostraCultural2025/wiki/1.-Informa%C3%A7%C3%B5es-Gerais#11-t%C3%ADtulo-do-jogo)
+  * [1.1 Mídia](https://github.com/SouzaDuda/Bela-e-a-Fera/wiki/1.-Prot%C3%B3tipo#11-m%C3%ADdia-do-prot%C3%B3tipo)
+  * [1.2 Descrição](https://github.com/SouzaDuda/Bela-e-a-Fera/wiki/1.-Prot%C3%B3tipo#12-descri%C3%A7%C3%A3o-detalhada-da-aplica%C3%A7%C3%A3o)
+  * [1.3 Widgets](https://github.com/SouzaDuda/Bela-e-a-Fera/wiki/1.-Prot%C3%B3tipo#13-widgets)
+  * [1.3 Parâmetros dos Widgets](https://github.com/SouzaDuda/Bela-e-a-Fera/wiki/1.-Prot%C3%B3tipo#14-par%C3%A2metros-dos-widgets)
